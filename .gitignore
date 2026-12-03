@@ -7,11 +7,11 @@ env/
 __pycache__/
 *.py[cod]
 
-# Variaveis de ambiente e credenciais
+# Variaveis de ambiente
 .env
 .env.*
 !.env.example
-
+!.env.test.example
 # Configuracoes locais
 .vscode/
 .idea/
